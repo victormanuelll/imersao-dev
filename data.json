@@ -1,0 +1,783 @@
+[
+  {
+    "nome": "Carlitos",
+    "descricao": "O maior artilheiro da história do Sport Club Internacional, com 485 gols. Liderou o lendário 'Rolo Compressor' na década de 1940.",
+    "ano": {
+      "inicio": 1938,
+      "fim": 1951
+    },
+    "link": "https://pt.wikipedia.org/wiki/Carlitos_(futebolista)",
+    "posicao": "Atacante",
+    "titulos": ["Campeonato Gaúcho (1940, 1941, 1942, 1943, 1944, 1945, 1947, 1948, 1950)"]
+  },
+  {
+    "nome": "Tesourinha",
+    "descricao": "Um dos maiores pontas da história do futebol brasileiro e peça chave do 'Rolo Compressor' nos anos 40, ao lado de Carlitos.",
+    "ano": {
+      "inicio": 1939,
+      "fim": 1949
+    },
+    "link": "https://pt.wikipedia.org/wiki/Tesourinha",
+    "posicao": "Atacante",
+    "titulos": ["Campeonato Gaúcho (1940, 1941, 1942, 1943, 1944, 1945, 1947, 1948)"]
+  },
+  {
+    "nome": "Ayrton Batatais",
+    "descricao": "Defensor lendário do 'Rolo Compressor', notável por sua liderança e segurança na zaga.",
+    "ano": {
+      "inicio": 1939,
+      "fim": 1949
+    },
+    "link": "https://pt.wikipedia.org/wiki/Ayrton_(futebolista)",
+    "posicao": "Zagueiro",
+    "titulos": ["Campeonato Gaúcho (1940, 1941, 1942, 1943, 1944, 1945, 1947, 1948)"]
+  },
+  {
+    "nome": "Bibiano",
+    "descricao": "Um dos grandes nomes do 'Rolo Compressor' na década de 1940, Bibiano foi um zagueiro técnico e vigoroso, que marcou época no clube e na Seleção Gaúcha.",
+    "ano": {
+      "inicio": 1940,
+      "fim": 1949
+    },
+    "link": "https://pt.wikipedia.org/wiki/Bibiano_(futebolista)",
+    "posicao": "Zagueiro",
+    "titulos": ["Campeonato Gaúcho (1940, 1941, 1942, 1943, 1944, 1945, 1947, 1948)"]
+  },
+  {
+    "nome": "Chico",
+    "descricao": "Goleiro do 'Rolo Compressor', fundamental na sequência de títulos estaduais da década de 40.",
+    "ano": {
+      "inicio": 1941,
+      "fim": 1952
+    },
+    "link": "https://pt.wikipedia.org/wiki/Chico_(futebolista_ga%C3%BAcho)",
+    "posicao": "Goleiro",
+    "titulos": ["Campeonato Gaúcho (1941, 1942, 1943, 1944, 1945, 1947, 1948, 1950, 1951, 1952)"]
+  },
+  {
+    "nome": "Adãozinho",
+    "descricao": "Ponta do 'Rolo Compressor', rápido e artilheiro, peça importante nos heptacampeonatos gaúchos.",
+    "ano": {
+      "inicio": 1943,
+      "fim": 1951
+    },
+    "link": "https://pt.wikipedia.org/wiki/Ad%C3%A3ozinho",
+    "posicao": "Atacante",
+    "titulos": ["Campeonato Gaúcho (1943, 1944, 1945, 1947, 1948, 1950, 1951)"]
+  },
+  {
+    "nome": "Pingo",
+    "descricao": "Atacante decisivo, parte da lendária equipe do 'Rolo Compressor' que dominou o futebol gaúcho nos anos 40.",
+    "ano": {
+      "inicio": 1944,
+      "fim": 1949
+    },
+    "link": "https://pt.wikipedia.org/wiki/Pingo_(futebolista_brasileiro)",
+    "posicao": "Atacante",
+    "titulos": ["Campeonato Gaúcho (1944, 1945, 1947, 1948)"]
+  },
+  {
+    "nome": "Larry",
+    "descricao": "Um dos maiores artilheiros da história do Inter nos anos 50, ídolo da época pré-Falcão.",
+    "ano": {
+      "inicio": 1951,
+      "fim": 1961
+    },
+    "link": "https://pt.wikipedia.org/wiki/Larry_(futebolista)",
+    "posicao": "Atacante",
+    "titulos": ["Campeonato Gaúcho (1951, 1952, 1953, 1955, 1961)"]
+  },
+  {
+    "nome": "Bodinho",
+    "descricao": "Atacante dos anos 50, parceiro de Larry e um dos grandes goleadores do clube.",
+    "ano": {
+      "inicio": 1951,
+      "fim": 1958
+    },
+    "link": "https://pt.wikipedia.org/wiki/Bodinho",
+    "posicao": "Atacante",
+    "titulos": ["Campeonato Gaúcho (1951, 1952, 1953, 1955)"]
+  },
+  {
+    "nome": "Sérgio Galocha",
+    "descricao": "Meia atacante ídolo da década de 60, conhecido por sua técnica e velocidade.",
+    "ano": {
+      "inicio": 1963,
+      "fim": 1969
+    },
+    "link": "https://pt.wikipedia.org/wiki/S%C3%A9rgio_Galocha",
+    "posicao": "Meia-atacante",
+    "titulos": ["Campeonato Gaúcho (1969)"]
+  },
+  {
+    "nome": "Claudiomiro",
+    "descricao": "Atacante que marcou o primeiro gol da história do estádio Beira-Rio. Jovem e promissor, foi um dos destaques do time no final dos anos 60 e início dos 70.",
+    "ano": {
+      "inicio": 1967,
+      "fim": 1971
+    },
+    "link": "https://pt.wikipedia.org/wiki/Claudiomiro_Estanislau_Soares",
+    "posicao": "Atacante",
+    "titulos": ["Campeonato Gaúcho (1969, 1970, 1971)"]
+  },
+  {
+    "nome": "Valdomiro",
+    "descricao": "Ponta-direita e jogador com mais partidas pelo clube (mais de 800 jogos). Peça fundamental na era de ouro dos anos 70, conquistando três títulos brasileiros.",
+    "ano": {
+      "inicio": 1968,
+      "fim": 1980
+    },
+    "link": "https://pt.wikipedia.org/wiki/Valdomiro_Vaz_Franco",
+    "posicao": "Atacante",
+    "titulos": ["Campeonato Brasileiro (1975, 1976, 1979)", "Campeonato Gaúcho (1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1978)"]
+  },
+  {
+    "nome": "Escurinho",
+    "descricao": "Atacante reserva de luxo no time multicampeão dos anos 70, era famoso por seus gols de cabeça decisivos, tornando-se um xodó da torcida.",
+    "ano": {
+      "inicio": 1970,
+      "fim": 1977
+    },
+    "link": "https://pt.wikipedia.org/wiki/Lu%C3%ADs_Carlos_Machado",
+    "posicao": "Atacante",
+    "titulos": ["Campeonato Brasileiro (1975, 1976)", "Campeonato Gaúcho (1970, 1971, 1972, 1973, 1974, 1975, 1976)"]
+  },
+  {
+    "nome": "Carpegiani",
+    "descricao": "Meio-campista cerebral e elegante, foi um dos pilares do time bicampeão brasileiro em 1975 e 1976, formando um trio inesquecível com Falcão e Caçapava.",
+    "ano": {
+      "inicio": 1970,
+      "fim": 1977
+    },
+    "link": "https://pt.wikipedia.org/wiki/Paulo_C%C3%A9sar_Carpegiani",
+    "posicao": "Meio-campista",
+    "titulos": ["Campeonato Brasileiro (1975, 1976)", "Campeonato Gaúcho (1970, 1971, 1972, 1973, 1974, 1975, 1976)"]
+  },
+  {
+    "nome": "Elías Figueroa",
+    "descricao": "Zagueiro chileno, 'Dom Elías' foi um pilar da defesa colorada nos anos 70, conquistando dois Campeonatos Brasileiros. É famoso pelo 'Gol Iluminado' na final de 1975.",
+    "ano": {
+      "inicio": 1972,
+      "fim": 1976
+    },
+    "link": "https://pt.wikipedia.org/wiki/El%C3%ADas_Figueroa",
+    "posicao": "Zagueiro",
+    "titulos": ["Campeonato Brasileiro (1975, 1976)", "Campeonato Gaúcho (1972, 1973, 1974, 1975, 1976)"]
+  },
+  {
+    "nome": "Marquinhos",
+    "descricao": "Lateral e zagueiro que participou ativamente das conquistas do Campeonato Brasileiro em 1975, 1976 e 1979.",
+    "ano": {
+      "inicio": 1972,
+      "fim": 1981
+    },
+    "link": "https://pt.wikipedia.org/wiki/Marquinhos_(futebolista_paraense)",
+    "posicao": "Defensor",
+    "titulos": ["Campeonato Brasileiro (1975, 1976, 1979)", "Campeonato Gaúcho (1972, 1973, 1974, 1975, 1976, 1978, 1981)"]
+  },
+  {
+    "nome": "Falcão",
+    "descricao": "Considerado o 'Rei de Roma' e um dos maiores volantes da história, liderou o Inter na conquista de três Campeonatos Brasileiros, um deles de forma invicta (1979).",
+    "ano": {
+      "inicio": 1973,
+      "fim": 1980
+    },
+    "link": "https://pt.wikipedia.org/wiki/Paulo_Roberto_Falc%C3%A3o",
+    "posicao": "Volante",
+    "titulos": ["Campeonato Brasileiro (1975, 1976, 1979)", "Campeonato Gaúcho (1973, 1974, 1975, 1976, 1978)"]
+  },
+  {
+    "nome": "Batista",
+    "descricao": "Volante de grande classe e titular da Seleção Brasileira na Copa de 1978, foi peça importante no meio-campo do Inter tricampeão brasileiro invicto em 1979.",
+    "ano": {
+      "inicio": 1973,
+      "fim": 1981
+    },
+    "link": "https://pt.wikipedia.org/wiki/Jo%C3%A3o_Batista_da_Silva",
+    "posicao": "Volante",
+    "titulos": ["Campeonato Brasileiro (1979)", "Campeonato Gaúcho (1973, 1974, 1975, 1976, 1978, 1981)"]
+  },
+  {
+    "nome": "Mauro Pastor",
+    "descricao": "Zagueiro de garra, multicampeão na década de 70, incluindo o tricampeonato brasileiro invicto de 1979.",
+    "ano": {
+      "inicio": 1973,
+      "fim": 1983
+    },
+    "link": "https://pt.wikipedia.org/wiki/Mauro_Pastor",
+    "posicao": "Zagueiro",
+    "titulos": ["Campeonato Brasileiro (1979)", "Campeonato Gaúcho (1973, 1974, 1975, 1976, 1978, 1981, 1982, 1983)"]
+  },
+  {
+    "nome": "Manga",
+    "descricao": "Goleiro icônico, conhecido pela segurança e por suas defesas espetaculares. Foi bicampeão brasileiro com o Inter em 1975 e 1976.",
+    "ano": {
+      "inicio": 1974,
+      "fim": 1976
+    },
+    "link": "https://pt.wikipedia.org/wiki/Manga_(goleiro)",
+    "posicao": "Goleiro",
+    "titulos": ["Campeonato Brasileiro (1975, 1976)", "Campeonato Gaúcho (1974, 1975, 1976)"]
+  },
+  {
+    "nome": "Jair",
+    "descricao": "Apelidado de 'Príncipe Jajá', foi um meio-campista talentoso e elegante que brilhou na década de 70, participando das conquistas dos Campeonatos Brasileiros de 1975 e 1976.",
+    "ano": {
+      "inicio": 1974,
+      "fim": 1977
+    },
+    "link": "https://pt.wikipedia.org/wiki/Jair_Gon%C3%A7alves_Prates",
+    "posicao": "Meio-campista",
+    "titulos": ["Campeonato Brasileiro (1975, 1976)", "Campeonato Gaúcho (1974, 1975, 1976)"]
+  },
+  {
+    "nome": "Benítez",
+    "descricao": "Lateral direito paraguaio, campeão brasileiro de 1975 e 1976. Conhecido por sua raça e marcação.",
+    "ano": {
+      "inicio": 1974,
+      "fim": 1978
+    },
+    "link": "https://pt.wikipedia.org/wiki/Ben%C3%ADtez_(futebolista)",
+    "posicao": "Lateral-direito",
+    "titulos": ["Campeonato Brasileiro (1975, 1976)", "Campeonato Gaúcho (1974, 1975, 1976, 1978)"]
+  },
+  {
+    "nome": "Caçapava",
+    "descricao": "Volante marcador implacável, formou ao lado de Falcão e Carpegiani um dos maiores meios-campos da história do Inter, sendo fundamental nos títulos brasileiros dos anos 70.",
+    "ano": {
+      "inicio": 1975,
+      "fim": 1979
+    },
+    "link": "https://pt.wikipedia.org/wiki/Lu%C3%ADs_Carlos_Melo_Lopes",
+    "posicao": "Volante",
+    "titulos": ["Campeonato Brasileiro (1975, 1976, 1979)", "Campeonato Gaúcho (1975, 1976, 1978)"]
+  },
+  {
+    "nome": "Paulo César Caju",
+    "descricao": "Atacante campeão mundial, fundamental nas conquistas do Campeonato Brasileiro de 1975 e 1976.",
+    "ano": {
+      "inicio": 1975,
+      "fim": 1977
+    },
+    "link": "https://pt.wikipedia.org/wiki/Paulo_C%C3%A9sar_Caju",
+    "posicao": "Atacante",
+    "titulos": ["Campeonato Brasileiro (1975, 1976)", "Campeonato Gaúcho (1975, 1976)"]
+  },
+  {
+    "nome": "Abel Braga",
+    "descricao": "Como zagueiro, foi campeão brasileiro em 1979. Como técnico, tornou-se um dos maiores da história do clube ao comandar o time nas inesquecíveis conquistas da Libertadores e do Mundial de 2006.",
+    "ano": {
+      "inicio": 1976,
+      "fim": 1979
+    },
+    "link": "https://pt.wikipedia.org/wiki/Abel_Braga",
+    "posicao": "Zagueiro",
+    "titulos": ["Campeonato Brasileiro (1979)", "Campeonato Gaúcho (1976, 1978)"]
+  },
+  {
+    "nome": "Mauro Galvão",
+    "descricao": "Zagueiro técnico e elegante, foi o capitão na conquista da Copa do Brasil de 1992. Sua liderança e qualidade na saída de bola marcaram sua passagem pelo clube.",
+    "ano": {
+      "inicio": 1979,
+      "fim": 1986
+    },
+    "link": "https://pt.wikipedia.org/wiki/Mauro_Galv%C3%A3o",
+    "posicao": "Zagueiro",
+    "titulos": ["Campeonato Gaúcho (1981, 1982, 1983, 1984)"]
+  },
+  {
+    "nome": "Dunga",
+    "descricao": "Capitão do tetra em 1994, o volante iniciou e encerrou sua carreira no Inter. Conhecido pela liderança e determinação, também teve uma passagem como técnico do clube.",
+    "ano": {
+      "inicio": 1980,
+      "fim": 1984
+    },
+    "link": "https://pt.wikipedia.org/wiki/Dunga",
+    "posicao": "Volante",
+    "titulos": ["Campeonato Gaúcho (1982, 1983, 1984)"]
+  },
+  {
+    "nome": "Branco",
+    "descricao": "Lateral-esquerdo da Seleção Brasileira e tetracampeão em 1994, teve passagem importante pelo Inter no início dos anos 80, destacando-se pela força de seu chute.",
+    "ano": {
+      "inicio": 1980,
+      "fim": 1981
+    },
+    "link": "https://pt.wikipedia.org/wiki/Branco_(futebolista)",
+    "posicao": "Lateral-esquerdo",
+    "titulos": ["Campeonato Gaúcho (1981)"]
+  },
+  {
+    "nome": "Gedson",
+    "descricao": "Meia atacante dos anos 80, conhecido por sua habilidade e técnica refinada, campeão gaúcho.",
+    "ano": {
+      "inicio": 1980,
+      "fim": 1986
+    },
+    "link": "https://pt.wikipedia.org/wiki/Gedson_Dias",
+    "posicao": "Meia-atacante",
+    "titulos": ["Campeonato Gaúcho (1981, 1982, 1983, 1984)"]
+  },
+  {
+    "nome": "Ruben Paz",
+    "descricao": "Maestro uruguaio que encantou o Beira-Rio nos anos 80 com sua técnica refinada, passes e gols. Foi eleito o melhor jogador do Campeonato Brasileiro de 1988.",
+    "ano": {
+      "inicio": 1982,
+      "fim": 1986
+    },
+    "link": "https://pt.wikipedia.org/wiki/Ruben_Paz",
+    "posicao": "Meio-campista",
+    "titulos": ["Campeonato Gaúcho (1982, 1983, 1984)"]
+  },
+  {
+    "nome": "Alemão",
+    "descricao": "Volante importante na década de 80, vencedor de diversos Campeonatos Gaúchos e peça fundamental do time.",
+    "ano": {
+      "inicio": 1982,
+      "fim": 1987
+    },
+    "link": "https://pt.wikipedia.org/wiki/Alem%C3%A3o_(futebolista,_nascido_em_1961)",
+    "posicao": "Volante",
+    "titulos": ["Campeonato Gaúcho (1982, 1983, 1984)"]
+  },
+  {
+    "nome": "Taffarel",
+    "descricao": "Um dos maiores goleiros da história do futebol brasileiro, tetracampeão mundial em 1994, foi revelado pelo Internacional, onde se destacou por sua agilidade e segurança.",
+    "ano": {
+      "inicio": 1985,
+      "fim": 1990
+    },
+    "link": "https://pt.wikipedia.org/wiki/Cl%C3%A1udio_Taffarel",
+    "posicao": "Goleiro",
+    "titulos": []
+  },
+  {
+    "nome": "Geraldo",
+    "descricao": "Atacante habilidoso, um dos heróis da conquista da Copa do Brasil de 1992.",
+    "ano": {
+      "inicio": 1988,
+      "fim": 1994
+    },
+    "link": "https://pt.wikipedia.org/wiki/Geraldo_(futebolista,_nascido_em_1969)",
+    "posicao": "Atacante",
+    "titulos": ["Copa do Brasil (1992)", "Campeonato Gaúcho (1991, 1992, 1994)"]
+  },
+  {
+    "nome": "Célio Silva",
+    "descricao": "Zagueiro forte, líder defensivo e autor de gols importantes, campeão da Copa do Brasil de 1992.",
+    "ano": {
+      "inicio": 1990,
+      "fim": 1993
+    },
+    "link": "https://pt.wikipedia.org/wiki/C%C3%A9lio_Silva",
+    "posicao": "Zagueiro",
+    "titulos": ["Copa do Brasil (1992)", "Campeonato Gaúcho (1991, 1992)"]
+  },
+  {
+    "nome": "Silas",
+    "descricao": "Meia-armador que comandou o Inter na conquista da Copa do Brasil de 1992, marcando época no início dos anos 90.",
+    "ano": {
+      "inicio": 1991,
+      "fim": 1994
+    },
+    "link": "https://pt.wikipedia.org/wiki/Silas_(futebolista)",
+    "posicao": "Meio-campista",
+    "titulos": ["Copa do Brasil (1992)", "Campeonato Gaúcho (1991, 1992, 1994)"]
+  },
+  {
+    "nome": "Fabiano Souza",
+    "descricao": "Atacante rápido e talentoso do final dos anos 90 e início dos 2000, ídolo e artilheiro em diversas edições do Gauchão.",
+    "ano": {
+      "inicio": 1994,
+      "fim": 1999
+    },
+    "link": "https://pt.wikipedia.org/wiki/Fabiano_Souza",
+    "posicao": "Atacante",
+    "titulos": ["Campeonato Gaúcho (1994, 1997)"]
+  },
+  {
+    "nome": "Gamarra",
+    "descricao": "Zagueiro paraguaio de classe mundial, famoso pela técnica limpa e por cometer poucas faltas. Teve uma passagem marcante pelo Inter antes de brilhar na Europa.",
+    "ano": {
+      "inicio": 1995,
+      "fim": 1997
+    },
+    "link": "https://pt.wikipedia.org/wiki/Carlos_Gamarra",
+    "posicao": "Zagueiro",
+    "titulos": ["Campeonato Gaúcho (1997)"]
+  },
+  {
+    "nome": "Fabiano",
+    "descricao": "Lateral-direito de grande força ofensiva, foi peça importante no time campeão da Copa do Brasil de 1992 e em diversas campanhas do Campeonato Gaúcho.",
+    "ano": {
+      "inicio": 1996,
+      "fim": 2000
+    },
+    "link": "https://pt.wikipedia.org/wiki/Fabiano_de_Lima_Campos_Maria",
+    "posicao": "Lateral-direito",
+    "titulos": ["Campeonato Gaúcho (1997)"]
+  },
+  {
+    "nome": "Christian",
+    "descricao": "Atacante veloz e goleador, teve uma passagem marcante pelo clube no final dos anos 90, sendo um dos principais artilheiros do time no período.",
+    "ano": {
+      "inicio": 1997,
+      "fim": 1999
+    },
+    "link": "https://pt.wikipedia.org/wiki/Christian_Corr%C3%AA_Dionisio",
+    "posicao": "Atacante",
+    "titulos": ["Campeonato Gaúcho (1997)"]
+  },
+  {
+    "nome": "Jardel",
+    "descricao": "Zagueiro com longa história no Inter, de 1999 a 2007, participando das bases dos times campeões de 2006.",
+    "ano": {
+      "inicio": 1999,
+      "fim": 2007
+    },
+    "link": "https://pt.wikipedia.org/wiki/Jardel_Rodrigues",
+    "posicao": "Zagueiro",
+    "titulos": ["Mundial de Clubes (2006)", "Copa Libertadores (2006)"]
+  },
+  {
+    "nome": "Daniel Carvalho",
+    "descricao": "Meia-atacante de grande habilidade e visão de jogo, foi uma das revelações da base colorada no início dos anos 2000, participando de campanhas de destaque.",
+    "ano": {
+      "inicio": 2001,
+      "fim": 2003
+    },
+    "link": "https://pt.wikipedia.org/wiki/Daniel_Carvalho",
+    "posicao": "Meia-atacante",
+    "titulos": ["Campeonato Gaúcho (2002, 2003)"]
+  },
+  {
+    "nome": "Nilmar",
+    "descricao": "Atacante de velocidade e técnica apurada, foi protagonista na inédita conquista da Copa Sul-Americana de 2008, sendo o artilheiro da competição.",
+    "ano": {
+      "inicio": 2002,
+      "fim": 2004
+    },
+    "link": "https://pt.wikipedia.org/wiki/Nilmar",
+    "posicao": "Atacante",
+    "titulos": ["Copa Sul-Americana (2008)", "Campeonato Gaúcho (2003, 2004, 2009)"]
+  },
+  {
+    "nome": "Clemer",
+    "descricao": "Goleiro titular nas maiores conquistas do clube, a Libertadores e o Mundial de 2006. Conhecido por sua liderança e defesas decisivas, é um dos goleiros mais vitoriosos da história do Inter.",
+    "ano": {
+      "inicio": 2002,
+      "fim": 2009
+    },
+    "link": "https://pt.wikipedia.org/wiki/Clemer",
+    "posicao": "Goleiro",
+    "titulos": ["Mundial de Clubes (2006)", "Copa Libertadores (2006)", "Copa Sul-Americana (2008)", "Recopa Sul-Americana (2007)"]
+  },
+  {
+    "nome": "Bolívar",
+    "descricao": "Apelidado de 'General', o zagueiro foi um pilar defensivo nas conquistas das Libertadores de 2006 e 2010, além do Mundial de Clubes. Sua liderança em campo era uma marca registrada.",
+    "ano": {
+      "inicio": 2003,
+      "fim": 2006
+    },
+    "link": "https://pt.wikipedia.org/wiki/Fabian_Guedes",
+    "posicao": "Zagueiro",
+    "titulos": ["Mundial de Clubes (2006)", "Copa Libertadores (2006, 2010)", "Recopa Sul-Americana (2011)"]
+  },
+  {
+    "nome": "Edinho",
+    "descricao": "Volante e capitão, peça fundamental na conquista da Libertadores e do Mundial de Clubes em 2006.",
+    "ano": {
+      "inicio": 2003,
+      "fim": 2008
+    },
+    "link": "https://pt.wikipedia.org/wiki/Edinho_(futebolista,_nascido_em_1982)",
+    "posicao": "Volante",
+    "titulos": ["Mundial de Clubes (2006)", "Copa Libertadores (2006)", "Recopa Sul-Americana (2007)"]
+  },
+  {
+    "nome": "Fernandão",
+    "descricao": "O 'Eterno Capitão', foi o líder e símbolo da conquista da primeira Libertadores e do Mundial de Clubes em 2006, marcando seu nome na história do clube.",
+    "ano": {
+      "inicio": 2004,
+      "fim": 2008
+    },
+    "link": "https://pt.wikipedia.org/wiki/Fernand%C3%A3o",
+    "posicao": "Atacante",
+    "titulos": ["Mundial de Clubes (2006)", "Copa Libertadores (2006)", "Recopa Sul-Americana (2007)"]
+  },
+  {
+    "nome": "Rafael Sobis",
+    "descricao": "Atacante decisivo, marcou os dois gols no primeiro jogo da final da Libertadores de 2006. Teve papel fundamental também no bicampeonato de 2010.",
+    "ano": {
+      "inicio": 2004,
+      "fim": 2006
+    },
+    "link": "https://pt.wikipedia.org/wiki/Rafael_S%C3%B3bis",
+    "posicao": "Atacante",
+    "titulos": ["Copa Libertadores (2006, 2010)"]
+  },
+  {
+    "nome": "Alex",
+    "descricao": "Meio-campista de grande técnica e visão de jogo, teve papel fundamental na conquista da Copa Sul-Americana de 2008. Retornou ao clube para mais uma passagem vitoriosa.",
+    "ano": {
+      "inicio": 2004,
+      "fim": 2009
+    },
+    "link": "https://pt.wikipedia.org/wiki/Alex_Raphael_Meschini",
+    "posicao": "Meio-campista",
+    "titulos": ["Copa Sul-Americana (2008)", "Campeonato Gaúcho (2004, 2005, 2008, 2009)"]
+  },
+  {
+    "nome": "Índio",
+    "descricao": "Zagueiro-artilheiro, tornou-se um dos maiores defensores da história do clube. Conquistou a Libertadores e o Mundial de 2006, além da Libertadores de 2010.",
+    "ano": {
+      "inicio": 2005,
+      "fim": 2014
+    },
+    "link": "https://pt.wikipedia.org/wiki/%C3%8Dndio_(futebolista)",
+    "posicao": "Zagueiro",
+    "titulos": ["Mundial de Clubes (2006)", "Copa Libertadores (2006, 2010)", "Copa Sul-Americana (2008)", "Recopa Sul-Americana (2007, 2011)"]
+  },
+  {
+    "nome": "Tinga",
+    "descricao": "Volante de grande identificação com a torcida, foi herói na conquista da Libertadores de 2006, marcando o gol do título. Retornou para vencer o bicampeonato em 2010.",
+    "ano": {
+      "inicio": 2005,
+      "fim": 2006
+    },
+    "link": "https://pt.wikipedia.org/wiki/Tinga_(futebolista)",
+    "posicao": "Volante",
+    "titulos": ["Copa Libertadores (2006, 2010)"]
+  },
+  {
+    "nome": "Iarley",
+    "descricao": "Atacante habilidoso e inteligente, foi eleito o melhor jogador da final do Mundial de Clubes de 2006 contra o Barcelona. Peça-chave no esquema tático de Abel Braga.",
+    "ano": {
+      "inicio": 2005,
+      "fim": 2008
+    },
+    "link": "https://pt.wikipedia.org/wiki/Pedro_Iarley",
+    "posicao": "Atacante",
+    "titulos": ["Mundial de Clubes (2006)", "Copa Libertadores (2006)"]
+  },
+  {
+    "nome": "Renan",
+    "descricao": "Goleiro revelado na base do Inter, foi o titular na campanha da Libertadores de 2010, realizando defesas importantes que ajudaram o time a conquistar o bicampeonato.",
+    "ano": {
+      "inicio": 2005,
+      "fim": 2008
+    },
+    "link": "https://pt.wikipedia.org/wiki/Renan_Brito_Soares",
+    "posicao": "Goleiro",
+    "titulos": ["Mundial de Clubes (2006)", "Copa Libertadores (2006)", "Recopa Sul-Americana (2007)"]
+  },
+  {
+    "nome": "Ceará",
+    "descricao": "Lateral direito multicampeão, marcou época como titular nas campanhas da Libertadores e do Mundial de 2006.",
+    "ano": {
+      "inicio": 2005,
+      "fim": 2009
+    },
+    "link": "https://pt.wikipedia.org/wiki/Cear%C3%A1_(futebolista)",
+    "posicao": "Lateral-direito",
+    "titulos": ["Mundial de Clubes (2006)", "Copa Libertadores (2006)", "Copa Sul-Americana (2008)", "Recopa Sul-Americana (2007)"]
+  },
+  {
+    "nome": "Fabiano Eller",
+    "descricao": "Zagueiro seguro, titular e destaque na defesa do Inter nas conquistas de 2006 e da Recopa Sul-Americana em 2007.",
+    "ano": {
+      "inicio": 2005,
+      "fim": 2007
+    },
+    "link": "https://pt.wikipedia.org/wiki/Fabiano_Eller",
+    "posicao": "Zagueiro",
+    "titulos": ["Mundial de Clubes (2006)", "Copa Libertadores (2006)", "Recopa Sul-Americana (2007)"]
+  },
+  {
+    "nome": "Marcão",
+    "descricao": "Volante combativo, campeão da Copa Sul-Americana de 2008 e peça fundamental no meio-campo colorado.",
+    "ano": {
+      "inicio": 2005,
+      "fim": 2009
+    },
+    "link": "https://pt.wikipedia.org/wiki/Marc%C3%A3o_(futebolista,_nascido_em_1976)",
+    "posicao": "Volante",
+    "titulos": ["Copa Sul-Americana (2008)", "Campeonato Gaúcho (2005, 2008, 2009)"]
+  },
+  {
+    "nome": "Guiñazú",
+    "descricao": "'El Cholo', volante argentino que se tornou símbolo de raça e entrega. Capitão na conquista da Copa Sul-Americana de 2008 e da Libertadores de 2010, é um dos jogadores mais queridos pela torcida.",
+    "ano": {
+      "inicio": 2007,
+      "fim": 2012
+    },
+    "link": "https://pt.wikipedia.org/wiki/Pablo_Gui%C3%B1az%C3%BA",
+    "posicao": "Volante",
+    "titulos": ["Copa Libertadores (2010)", "Copa Sul-Americana (2008)", "Recopa Sul-Americana (2011)"]
+  },
+  {
+    "nome": "Andrezinho",
+    "descricao": "Meia-atacante talentoso, decisivo nas campanhas da Copa Sul-Americana de 2008 e da Libertadores de 2010.",
+    "ano": {
+      "inicio": 2007,
+      "fim": 2010
+    },
+    "link": "https://pt.wikipedia.org/wiki/Andrezinho_(futebolista,_nascido_em_1983)",
+    "posicao": "Meia-atacante",
+    "titulos": ["Copa Libertadores (2010)", "Copa Sul-Americana (2008)"]
+  },
+  {
+    "nome": "D'Alessandro",
+    "descricao": "Ídolo recente, o argentino foi o maestro do time na conquista da Libertadores de 2010. É o segundo jogador com mais partidas pelo clube e um dos maiores estrangeiros da história do Inter.",
+    "ano": {
+      "inicio": 2008,
+      "fim": 2020
+    },
+    "link": "https://pt.wikipedia.org/wiki/Andr%C3%A9s_D%27Alessandro",
+    "posicao": "Meio-campista",
+    "titulos": ["Copa Libertadores (2010)", "Copa Sul-Americana (2008)", "Recopa Sul-Americana (2011)"]
+  },
+  {
+    "nome": "Sandro",
+    "descricao": "Volante de muita força física e qualidade técnica, foi revelado pelo Inter e um dos destaques na campanha do bicampeonato da Libertadores em 2010.",
+    "ano": {
+      "inicio": 2008,
+      "fim": 2010
+    },
+    "link": "https://pt.wikipedia.org/wiki/Sandro_Ranieri",
+    "posicao": "Volante",
+    "titulos": ["Copa Libertadores (2010)"]
+  },
+  {
+    "nome": "Juan",
+    "descricao": "Zagueiro com duas passagens vitoriosas, campeão da Libertadores de 2010 e referência na defesa colorada.",
+    "ano": {
+      "inicio": 2008,
+      "fim": 2015
+    },
+    "link": "https://pt.wikipedia.org/wiki/Juan_Maluenda",
+    "posicao": "Zagueiro",
+    "titulos": ["Copa Libertadores (2010)", "Recopa Sul-Americana (2011)"]
+  },
+  {
+    "nome": "Leandro Damião",
+    "descricao": "Centroavante de força e faro de gol, foi o artilheiro da Copa Libertadores de 2010, sendo fundamental para a conquista do bicampeonato.",
+    "ano": {
+      "inicio": 2009,
+      "fim": 2013
+    },
+    "link": "https://pt.wikipedia.org/wiki/Leandro_Dami%C3%A3o",
+    "posicao": "Atacante",
+    "titulos": ["Copa Libertadores (2010)", "Recopa Sul-Americana (2011)"]
+  },
+  {
+    "nome": "Giuliano",
+    "descricao": "Meia-atacante fundamental na conquista da Libertadores de 2010, sendo eleito o melhor jogador da competição com atuações decisivas e gols importantes.",
+    "ano": {
+      "inicio": 2009,
+      "fim": 2010
+    },
+    "link": "https://pt.wikipedia.org/wiki/Giuliano_Victor_de_Paula",
+    "posicao": "Meia-atacante",
+    "titulos": ["Copa Libertadores (2010)"]
+  },
+  {
+    "nome": "Kléber",
+    "descricao": "Lateral esquerdo de técnica apurada, multicampeão e peça chave na conquista da Libertadores de 2010.",
+    "ano": {
+      "inicio": 2009,
+      "fim": 2013
+    },
+    "link": "https://pt.wikipedia.org/wiki/Kl%C3%A9ber_(futebolista,_nascido_em_1980)",
+    "posicao": "Lateral-esquerdo",
+    "titulos": ["Copa Libertadores (2010)", "Recopa Sul-Americana (2011)"]
+  },
+  {
+    "nome": "Oscar",
+    "descricao": "Meia de grande talento revelado na base do Inter, foi peça importante na conquista da Recopa Sul-Americana de 2011 antes de se transferir para o futebol europeu.",
+    "ano": {
+      "inicio": 2010,
+      "fim": 2012
+    },
+    "link": "https://pt.wikipedia.org/wiki/Oscar_(futebolista)",
+    "posicao": "Meio-campista",
+    "titulos": ["Recopa Sul-Americana (2011)", "Campeonato Gaúcho (2011, 2012)"]
+  },
+  {
+    "nome": "Rodrigo Dourado",
+    "descricao": "Volante formado na base, o 'Pai do Gol' se destacou pela qualidade no passe e pela liderança, sendo capitão do time por um longo período e peça fundamental no meio-campo.",
+    "ano": {
+      "inicio": 2012,
+      "fim": 2022
+    },
+    "link": "https://pt.wikipedia.org/wiki/Rodrigo_Dourado",
+    "posicao": "Volante",
+    "titulos": ["Campeonato Gaúcho (2013, 2014, 2015, 2016)"]
+  },
+  {
+    "nome": "Alisson Becker",
+    "descricao": "Goleiro de classe mundial, formado na base do Inter. Assumiu a titularidade e se tornou um dos melhores do mundo na posição, antes de brilhar no futebol europeu e na Seleção Brasileira.",
+    "ano": {
+      "inicio": 2013,
+      "fim": 2016
+    },
+    "link": "https://pt.wikipedia.org/wiki/Alisson_Becker",
+    "posicao": "Goleiro",
+    "titulos": ["Campeonato Gaúcho (2013, 2014, 2015, 2016)"]
+  },
+  {
+    "nome": "Charles Aránguiz",
+    "descricao": "Volante chileno de técnica refinada e grande dinâmica de jogo. Teve uma passagem de grande destaque, sendo um dos principais jogadores do time antes de se transferir para a Europa.",
+    "ano": {
+      "inicio": 2014,
+      "fim": 2015
+    },
+    "link": "https://pt.wikipedia.org/wiki/Charles_Ar%C3%A1nguiz",
+    "posicao": "Volante",
+    "titulos": ["Campeonato Gaúcho (2014, 2015)"]
+  },
+  {
+    "nome": "Nico López",
+    "descricao": "Atacante uruguaio, foi o artilheiro do time em temporadas consecutivas, destacando-se por seus gols e dribles. Foi uma das principais referências ofensivas do Inter em sua passagem.",
+    "ano": {
+      "inicio": 2016,
+      "fim": 2019
+    },
+    "link": "https://pt.wikipedia.org/wiki/Nico_L%C3%B3pez",
+    "posicao": "Atacante",
+    "titulos": []
+  },
+  {
+    "nome": "Edenilson",
+    "descricao": "Meio-campista polivalente e de grande regularidade, tornou-se um dos jogadores com mais partidas pelo clube no século XXI. Conhecido pela sua chegada na área e gols importantes.",
+    "ano": {
+      "inicio": 2017,
+      "fim": 2022
+    },
+    "link": "https://pt.wikipedia.org/wiki/Edenilson_Andrade_dos_Santos",
+    "posicao": "Meio-campista",
+    "titulos": []
+  },
+  {
+    "nome": "Víctor Cuesta",
+    "descricao": "Zagueiro argentino que se tornou um dos pilares da defesa colorada por várias temporadas. Sua raça e qualidade técnica o tornaram um dos favoritos da torcida.",
+    "ano": {
+      "inicio": 2017,
+      "fim": 2022
+    },
+    "link": "https://pt.wikipedia.org/wiki/V%C3%ADctor_Cuesta",
+    "posicao": "Zagueiro",
+    "titulos": []
+  },
+  {
+    "nome": "Paolo Guerrero",
+    "descricao": "Centroavante peruano de renome internacional, teve uma passagem marcante pelo Inter, sendo o artilheiro da Copa do Brasil de 2019 e uma referência de liderança no ataque.",
+    "ano": {
+      "inicio": 2018,
+      "fim": 2021
+    },
+    "link": "https://pt.wikipedia.org/wiki/Paolo_Guerrero",
+    "posicao": "Atacante",
+    "titulos": []
+  }
+]

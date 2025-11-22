@@ -1,0 +1,416 @@
+* {
+    box-sizing: border-box; /* Garante que padding e border não aumentem o tamanho total do elemento */
+}
+
+:root {
+    --inter-red: #c8102e;
+    --background-light: #ffffff; /* Fundo branco */
+    --text-primary: #18181b; /* Um preto suave para textos */
+    --text-secondary: #52525b;
+    --white: #ffffff;
+}
+
+body {
+    margin: 0; /* Remove a margem padrão do body */
+    background-color: var(--background-light); /* Fundo cinza claro */
+    color: var(--text-primary); /* Cor de texto principal */
+    font-family: "Poppins", sans-serif; /* Define a família da fonte */
+    display: flex; /* Habilita o layout flexbox */
+    flex-direction: column; /* Organiza os elementos em coluna */
+    min-height: 100vh; /* Garante que o body tenha no mínimo a altura da tela */
+    position: relative; /* Necessário para o posicionamento do pseudo-elemento */
+    transition: background-color 0.3s ease; /* Transição suave */
+}
+
+header {
+    padding: 1rem; /* Espaçamento interno */
+    display: grid; /* Habilita o layout grid */
+    grid-template-columns: 1fr auto 1fr; /* Cria 3 colunas: esquerda, centro, direita */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    position: sticky; /* Mantém o cabeçalho fixo no topo ao rolar a página */
+    top: 0; /* Posição do topo quando sticky */
+    background-color: rgba(255, 255, 255, 0.85); /* Fundo branco com leve transparência */
+    backdrop-filter: blur(10px); /* Efeito de desfoque para o que está atrás */
+    z-index: 10; /* Define a ordem de empilhamento para ficar sobre outros elementos */
+    gap: 2rem; /* Espaçamento entre os elementos flex */
+    border-bottom: 1px solid #e4e4e7;
+}
+
+header h1 {
+    font-size: 1.5rem; /* Tamanho da fonte */
+    margin: 0; /* Remove a margem padrão */
+    font-weight: 500; /* Peso da fonte (médio) */
+    color: var(--inter-red); /* Cor do texto (vermelho) */
+    cursor: pointer; /* Muda o cursor para indicar que é clicável */
+    transition: transform 0.2s ease; /* Adiciona transição para o efeito de hover */
+}
+
+header h1:hover {
+    transform: scale(1.05); /* Aumenta ligeiramente o tamanho ao passar o mouse */
+}
+
+.header-left {
+    justify-self: start; /* Alinha o conteúdo à esquerda */
+    padding-left: 1rem;
+}
+
+.header-center {
+    justify-self: center; /* Alinha o conteúdo ao centro */
+}
+
+.header-right {
+    justify-self: end; /* Alinha o conteúdo à direita */
+    padding-right: 1rem;
+}
+
+.button-group {
+    display: flex;
+    gap: 1rem;
+}
+
+.header-button {
+    padding: 0.75rem 1.5rem; /* Espaçamento interno ajustado */
+    border-radius: 0.75rem; /* Bordas mais suaves */
+    border: none; /* Remove a borda padrão */
+    cursor: pointer; /* Muda o cursor para uma mão ao passar por cima */
+    font-family: inherit; /* Herda a família da fonte */
+    font-weight: 500; /* Peso da fonte */
+    font-size: 0.9rem; /* Tamanho da fonte ajustado */
+    white-space: nowrap; /* Impede a quebra de linha do texto */
+    transition: all 0.2s ease; /* Transição suave para todas as propriedades */
+    background-color: transparent;
+    color: var(--text-primary);
+    border: 1px solid #d4d4d8;
+}
+
+.header-button:hover {
+    background-color: var(--inter-red);
+    color: var(--white);
+    border-color: var(--inter-red);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(254, 0, 0, 0.2);
+}
+
+.header-button:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+.icon-button {
+    padding: 0.5rem;
+    width: 50px; /* Largura fixa */
+    height: 50px; /* Altura fixa */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%; /* Botão redondo */
+}
+
+.icon-button img {
+    height: 100%;
+    width: auto;
+}
+
+.icon-button:hover {
+    background-color: #f4f4f5; /* Leve fundo cinza no hover */
+    transform: translateY(-2px) scale(1.05); /* Efeito de levantar e aumentar */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+main {
+    overflow-y: auto; /* Adiciona uma barra de rolagem vertical apenas se o conteúdo exceder a altura */
+    max-width: 80rem; /* Largura máxima do conteúdo principal */
+    width: 100%; /* Garante que o main ocupe a largura disponível */
+    margin: 0 auto; /* Centraliza o conteúdo principal horizontalmente */
+    flex: 1; /* Faz o main crescer para ocupar o espaço disponível, empurrando o footer para baixo */
+}
+
+.card-container {
+    padding: 2rem; /* Espaçamento interno */
+    opacity: 0; /* Começa invisível para a animação de fade-in */
+    animation: fadeIn 0.5s forwards; /* Animação de fade-in */
+}
+
+/* Animação para o conteúdo aparecer suavemente */
+#logo-inicial {
+    display: block; /* Permite a aplicação de margens automáticas */
+    max-width: 200px; /* Define um tamanho máximo para o logo */
+    margin: 4rem auto; /* Centraliza o logo horizontalmente e adiciona margem vertical */
+    opacity: 0.8; /* Leve transparência para integrar melhor ao fundo */
+    pointer-events: none; /* Impede que a imagem interfira com cliques do mouse */
+}
+
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+.elenco-lista {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 2rem; /* Espaçamento após cada lista de posição */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.elenco-lista li {
+    /* O estilo foi movido para o .player-link para um comportamento mais estável */
+}
+
+.player-link {
+    display: block;
+    text-decoration: none;
+    font-size: 1rem;
+    background-color: var(--white);
+    color: var(--text-secondary);
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid #e4e4e7;
+    transition: all 0.2s ease;
+}
+
+.player-link:hover {
+    background-color: var(--inter-red);
+    color: var(--white);
+    transform: scale(1.03);
+    box-shadow: 0 2px 8px rgba(254, 0, 0, 0.2);
+}
+
+
+.posicao-titulo {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    border-bottom: 2px solid var(--inter-red);
+    padding-bottom: 0.5rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+article {
+    background: var(--white);
+    border-radius: 1rem;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #e4e4e7;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+article:hover {
+    transform: translateY(-5px); /* Efeito de levantar o card */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.07);
+}
+
+article h2 {
+    margin-top: 0; /* Remove a margem superior */
+    font-weight: 600; /* Peso da fonte */
+    font-size: 1.6rem; /* Tamanho da fonte */
+    margin-bottom: 0.25rem; /* Margem inferior */
+    color: var(--inter-red); /* Cor do texto (vermelho) */
+}
+
+article p {
+    margin: 0.5rem 0; /* Margem superior e inferior */
+    line-height: 1.6; /* Altura da linha para melhor legibilidade */
+    font-size: 1rem; /* Tamanho da fonte */
+    margin-bottom: 0.5rem; /* Margem inferior */
+    color: var(--text-secondary);
+}
+
+article p strong {
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+/* Estilos para a seção de títulos */
+.card-titles {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e4e4e7;
+}
+
+.card-titles h4 {
+    margin: 0 0 0.75rem 0;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.card-titles ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+article a {
+    color: var(--inter-red);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+article a:hover {
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
+
+.footer {
+    background-color: var(--background-light);
+    color: var(--text-secondary);
+    padding: 1.5rem 2rem; /* Espaçamento interno aumentado */
+    font-size: 0.8rem; /* Tamanho da fonte */
+    border-top: 1px solid #e4e4e7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* Permite quebrar a linha em telas menores */
+    gap: 1rem;
+}
+
+.footer-location {
+    color: var(--inter-red); /* Cor do texto (vermelho) */
+    margin-bottom: 10px; /* Margem inferior */
+    text-align: center; /* Centraliza o texto */
+}
+
+.footer-links {
+    list-style: none; /* Remove os marcadores da lista */
+    display: flex; /* Habilita o layout flexbox */
+    gap: 1.5rem; /* Espaçamento entre os links */
+    padding: 0; /* Remove o padding padrão da lista */
+    margin: 0;
+}
+
+.footer-links a {
+    color: var(--text-secondary);
+    text-decoration: none; /* Remove o sublinhado */
+    transition: color 0.2s; /* Transição suave para a cor */
+}
+
+.footer-links a:hover {
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
+
+.copyright {
+    font-size: 0.8rem;
+    margin: 0; /* Remove margens padrão */
+}
+
+@media (max-width: 768px) {
+    header { /* Estilos para telas com largura máxima de 768px */
+        flex-direction: column; /* Organiza os itens do cabeçalho em coluna */
+        padding: 1rem; /* Reduz o espaçamento interno */
+    }
+
+    header h1 { /* Estilos para o h1 no cabeçalho em telas menores */
+        text-align: center; /* Centraliza o texto */
+        margin-bottom: 1rem; /* Adiciona margem inferior */
+    }
+
+    main { /* Estilos para o main em telas menores */
+        padding: 0 1rem; /* Adiciona espaçamento lateral */
+    }
+
+    article:hover { /* Estilos para o article em telas menores */
+        transform: none; /* Remove o efeito de escala ao passar o mouse */
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 { /* Estilos para o h1 em telas com largura máxima de 480px */
+        font-size: 1rem; /* Reduz ainda mais o tamanho da fonte */
+        max-width: 70%; /* Define uma largura máxima */
+        word-wrap: break-word; /* Permite a quebra de palavras longas */
+    }
+
+    article h2 { /* Estilos para o h2 do article em telas muito pequenas */
+        font-size: 1.3rem; /* Reduz o tamanho da fonte */
+    }
+
+    .elenco-lista {
+        column-count: 1; /* Usa apenas uma coluna em telas pequenas */
+    }
+
+    .footer { /* Estilos para o rodapé em telas muito pequenas */
+        display: none; /* Oculta o rodapé */
+    }
+
+    button { /* Estilos para o botão em telas muito pequenas */
+        margin-top: 1rem; /* Adiciona margem no topo */
+    }
+}
+
+.hino-container {
+    padding: 1rem;
+}
+
+.hino-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: flex-start;
+    margin-top: 1.5rem;
+}
+
+.hino-video {
+    flex: 1 1 500px; /* Permite que o vídeo cresça e encolha */
+    min-width: 300px;
+}
+
+.hino-video iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9; /* Mantém a proporção do vídeo */
+    border-radius: 0.75rem;
+    border: 1px solid #e4e4e7;
+}
+
+.hino-letra {
+    flex: 1 1 300px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+.hino-letra p {
+    margin-bottom: 1.5rem;
+}
+
+/* --- Estilos do Loader --- */
+.loader-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(244, 244, 245, 0.8); /* Fundo semi-transparente */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; /* Garante que fique acima de tudo */
+    opacity: 1;
+    transition: opacity 0.5s ease; /* Transição suave para desaparecer */
+    pointer-events: all;
+}
+
+.loader-container.hidden {
+    opacity: 0;
+    pointer-events: none; /* Impede interação quando estiver invisível */
+}
+
+.loader {
+    border: 6px solid #e4e4e7; /* Cinza claro para a borda */
+    border-top: 6px solid var(--inter-red); /* Vermelho do Inter para a parte que gira */
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
